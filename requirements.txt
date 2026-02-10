@@ -1,0 +1,14 @@
+# Flows Backend - TikTok + Tinder benzeri uygulama
+# Python 3.11 veya 3.12 önerilir; 3.13'te pydantic bazen sorun çıkarabilir
+fastapi>=0.109,<0.116
+uvicorn[standard]>=0.27
+sqlalchemy>=2.0.25
+python-jose[cryptography]>=3.3
+passlib[bcrypt]>=1.7
+python-multipart>=0.0.9
+pydantic>=2.6,<3
+email-validator>=2.0
+pydantic-settings>=2.1
+python-dotenv>=1.0
+aiosqlite>=0.19
+aiofiles>=23.2
